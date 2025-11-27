@@ -1,0 +1,9 @@
+1. Start Spring Boot Backend:
+  cd spring_adfd_final
+  ./mvnw spring-boot:run
+  (or use mvnw.cmd spring-boot:run on Windows)
+ 
+2. Start Flutter App:
+  cd lab_flutter_asm_final
+  flutter pub get
+  flutter run
